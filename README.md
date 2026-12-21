@@ -1,7 +1,7 @@
-# Ambix Video Sync
+# AmbiX Video Sync
 This program automatically merges ambisonics audio and 360 video into a single file using FFmpeg and injects the required metadata with the Google spatial metadata injector.
 
-The audio alignment is done via a FFT cross correlation between the ambix audio and the video audio, it is important that the ambix audio is longer than the recorded video to make the alignment work.
+The audio alignment is done via a FFT cross correlation between the AmbiX audio and the video audio, it is important that the AmbiX audio is longer than the recorded video to make the alignment work.
 
 
 
@@ -47,5 +47,5 @@ where video.mp4 is the recorded video, audio.wav is the ambisonics audio file an
 I prefer mp4 video format as output as both the suggested players recognize it.
 
 # Player
-On smartphone and PC, I suggest using [VLC](https://www.videolan.org/) as it supports AMBIX audio format.
+On smartphone and PC, I suggest using [VLC](https://www.videolan.org/) as it supports AmbiX audio format.
 On a VR headset use [showtime vr](https://showtimevr.eu/) if the preinstalled player doesn't work with spatial audio (e.g. I experienced some troubles with Meta built-in player).
